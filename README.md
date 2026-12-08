@@ -107,7 +107,8 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Hema Kalyan Murapaka - [@kalyanmurapaka274@gmail.com](kalyanmurapaka274@gmail.com)
+Pankaj kumar
+jogipankaj203@gmail.com
 
 
 ## Acknowledgements
